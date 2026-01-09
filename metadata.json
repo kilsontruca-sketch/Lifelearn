@@ -1,0 +1,7 @@
+{
+  "name": "LifeLearn",
+  "description": "Uma plataforma educacional holística que une o rigor acadêmico com habilidades para a vida. Gera documentos personalizados, oferece tutoria socrática e orientação por voz em tempo real.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
